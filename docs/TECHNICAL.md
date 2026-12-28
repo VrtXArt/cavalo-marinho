@@ -114,3 +114,25 @@ Sensores ultrassônicos são uma linha a documentar separadamente: modelo, quant
 - Repetir com pessoas reais, diferentes condições de iluminação e montagem de projeção.
 
 Não há evidência de suíte automatizada de testes. A validação da R09 é compilação e avaliação perceptiva local.
+
+## Ambiente de compilação de referência
+
+| Componente | Versão |
+|---|---|
+| Ubuntu | 24.04.5 LTS — x86_64 / X11 |
+| openFrameworks | 0.12.0 |
+| OpenGL | 4.1 programmable |
+| GLSL (ofxFlowTools) | 410 |
+| System OpenCV + contrib | 4.14.0 |
+| ofxOpenCv | openFrameworks 0.12.0 |
+| ofxGui | openFrameworks 0.12.0 |
+| ofxFlowTools | ideocentric/master |
+| Qt Creator | Reference IDE |
+
+**ofxFlowTools:** https://github.com/ideocentric/ofxFlowTools
+
+**Commit:** `8acc0d49a917a2b98af831201426ba370da83aa7`
+
+**OpenGL:** `settings.setGLVersion(4, 1);`
+
+Ambiente de referência validado em 18/10/2026. A versão do OpenCV do sistema não determina a versão vinculada ao aplicativo. CUDA, cuDNN e TensorRT não são requisitos comprovados. A GPU de referência não constitui requisito mínimo.

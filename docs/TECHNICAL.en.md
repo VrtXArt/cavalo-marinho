@@ -114,3 +114,25 @@ Ultrasonic sensors require separate documentation: model, quantity, microcontrol
 - Repeat with real people, different lighting conditions and a projection installation.
 
 There is no evidence of an automated test suite. R09 validation consists of compilation and local perceptual evaluation.
+
+## Reference build environment
+
+| Component | Version |
+|---|---|
+| Ubuntu | 24.04.5 LTS — x86_64 / X11 |
+| openFrameworks | 0.12.0 |
+| OpenGL | 4.1 programmable |
+| GLSL (ofxFlowTools) | 410 |
+| System OpenCV + contrib | 4.14.0 |
+| ofxOpenCv | openFrameworks 0.12.0 |
+| ofxGui | openFrameworks 0.12.0 |
+| ofxFlowTools | ideocentric/master |
+| Qt Creator | Reference IDE |
+
+**ofxFlowTools:** https://github.com/ideocentric/ofxFlowTools
+
+**Commit:** `8acc0d49a917a2b98af831201426ba370da83aa7`
+
+**OpenGL:** `settings.setGLVersion(4, 1);`
+
+Reference baseline validated on 2026-10-18. System OpenCV version does not establish the linked application version. CUDA, cuDNN and TensorRT are not established requirements. Reference GPU is not a minimum requirement.
