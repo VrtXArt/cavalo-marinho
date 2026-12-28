@@ -1,0 +1,13 @@
+/build/
+/obj/
+/.qtc_clangd/
+/bin/*
+!/bin/data/
+*.user
+*.user.*
+*.bak
+*.o
+*.so
+*.log
+*.zip
+**/PUBLICACAO_CHECKLIST*.md
