@@ -50,3 +50,12 @@ Interessa-nos o diálogo com artistas, educadores, desenvolvedores e pesquisador
 ## Autoria, privacidade e direitos
 
 Concepção artística: **FABX Art**. As contribuições visuais das oficinas devem ser creditadas e publicadas somente mediante autorização adequada. A disponibilização do código não implica autorização automática para reutilizar imagens, registros de participantes ou a obra artística. A licença do código e as permissões dos materiais serão explicitadas antes da publicação definitiva.
+
+
+## Palavras-chave
+
+Arte interativa, arte participativa, arte generativa,
+instalação artística, visão computacional, fluxo óptico,
+presença coletiva, expressão compartilhada, síntese sonora,
+interação audiovisual, programação criativa, arte e tecnologia,
+processamento em tempo real, openFrameworks, OpenCV, C++, GLSL.

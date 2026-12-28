@@ -50,3 +50,12 @@ We welcome dialogue with artists, educators, developers and researchers on colle
 ## Authorship, privacy and rights
 
 Artistic conception: **FABX Art**. Workshop contributions should be credited and published only with appropriate permission. Publishing source code does not automatically grant permission to reuse images, participant records or the artwork itself. Code licensing and asset permissions must be clarified before definitive publication.
+
+
+## Keywords
+
+Interactive art, participatory art, generative art,
+installation art, computer vision, optical flow,
+collective presence, shared expression, sound synthesis,
+audiovisual interaction, creative coding, art and technology,
+real-time processing, openFrameworks, OpenCV, C++, GLSL.
